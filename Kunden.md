@@ -18,11 +18,18 @@ Damit Kunden auf Rechnung kaufen können müssen sie zusätzlich den Tag **wpdne
 
 
 
-# Tags für Kunden
-
+# Tags für Kundengruppen (Discount Groups)
+*Kunden sollten nur einen dieser Tags haben!*
 |Tag|Beschreibung|*Anmerkung*|
 |---|---|---|
 |standard|für Kleinkunden wie Kioskbesitzer|*wird automatisch neuen Kundenprofielen zugewiesen*|
 |supermarkt|Supermärkte erhalten eigene Lieferkonditionen|*Supermärkte erhalten bei uns die Möglichkeit auf Rechnung zu kaufen, dafür muss zusätzlich der Tag "wpdnet" hinzugefügt werden*|
 |ausland|kunden aus Österreich haben erhöhte Lieferkosten und müssen darum einen anderen Mindestbestellwert erhalten||
 |foodbrother|foodbrother hat ein eigens Sortiment & Lieferkosten|*sichtbarkeit der Kategorie "Foodbrother wird durch WholesaleLockManager geregelt und ist mit dem selben Tag verknüpft"*|
+
+## Weitere Tags 
+*Diese Tags werden verwendet um weitere Funktionalitäten zu benutzen oder über Kunden über Shopify Filter schneller zu finden*
+|Tag|Beschreibung|
+|---|---|
+|standard|für Kleinkunden wie Kioskbesitzer|
+|supermarkt|Supermärkte erhalten eigene Lieferkonditionen|
