@@ -1,10 +1,13 @@
-#CandyBrands#
+# CandyBrands
 *Welcome to the CandyBrands wiki!*
 
-##Contents##
+Dies ist das interne CandyBrands Wiki. Es dient den Nutzern die Workflows und Konzepte zu verstehen um das Backend zu bedienen.
 
-This Wiki will help you to:
+## Inhalt
+Dieses Wiki Hilft dir:
 
--Create and Manage Accouts
+- Accounts zu verwalten
 
--Create and Manage Products
+- Produkte zu Verwalten
+
+- Mit Bestellungen um zu gehen.
