@@ -1,4 +1,4 @@
-# CandyBrands
+
 *Welcome to the CandyBrands wiki!*
 
 Dies ist das interne CandyBrands Wiki. Es dient den Nutzern die Workflows und Konzepte zu verstehen um das Backend zu bedienen.
