@@ -24,6 +24,7 @@ Damit Kunden auf Rechnung kaufen können müssen sie zusätzlich den Tag **wpdne
 |---|---|---|
 |standard|für Kleinkunden wie Kioskbesitzer|*wird automatisch neuen Kundenprofielen zugewiesen*|
 |supermarkt|Supermärkte erhalten eigene Lieferkonditionen|*Supermärkte erhalten bei uns die Möglichkeit auf Rechnung zu kaufen, dafür muss zusätzlich der Tag "wpdnet" hinzugefügt werden*|
+|supermarktplus|das selbe wie supermarkt + 2% Rabatt||
 |ausland|kunden aus Österreich haben erhöhte Lieferkosten und müssen darum einen anderen Mindestbestellwert erhalten||
 |foodbrother|foodbrother hat ein eigens Sortiment & Lieferkosten|*sichtbarkeit der Kategorie "Foodbrother wird durch WholesaleLockManager geregelt und ist mit dem selben Tag verknüpft"*|
 
