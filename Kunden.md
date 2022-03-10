@@ -31,5 +31,4 @@ Damit Kunden auf Rechnung kaufen können müssen sie zusätzlich den Tag **wpdne
 *Diese Tags werden verwendet um weitere Funktionalitäten zu benutzen oder über Kunden über Shopify Filter schneller zu finden*
 |Tag|Beschreibung|
 |---|---|
-|standard|für Kleinkunden wie Kioskbesitzer|
-|supermarkt|Supermärkte erhalten eigene Lieferkonditionen|
+|wpdnet| Kann auf Rechnung Kaufen|
