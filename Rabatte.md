@@ -1,5 +1,5 @@
 # Rabatte
-*Damit Rabatte für den Kunden anwendbar sind, müssen sie unter "Apps>Wholesale Pricing Discount>Settings>Wholesale discount codes" aktiviert werden*
+*Damit Rabatte für den Kunden anwendbar sind, müssen sie unter "Apps>Wholesale Pricing Discount>Settings>Wholesale discount codes" aktiviert werden!*
 
 
 Rabatte werden über die App "Wholesale Pricing Discount" gesteuert.
